@@ -7,7 +7,7 @@
 5. [Nautilus Armor](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Nautilus-Armor)
 6. [Elytra](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Elytra)
 7. [Enchanted Golden Apples](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Enchanted-Golden-Apple)
-8. [Heavy Core](url)
+8. [Heavy Core](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Heavy-Core)
 9. [Music Discs](url)
 10. [XP Bottle](url)
 11. [Element Paintings](url)
