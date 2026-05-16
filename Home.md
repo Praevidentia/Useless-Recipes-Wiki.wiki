@@ -9,5 +9,5 @@
 7. [Enchanted Golden Apples](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Enchanted-Golden-Apple)
 8. [Heavy Core](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Heavy-Core)
 9. [Music Discs](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Music-Discs)
-10. [XP Bottle](url)
+10. [XP Bottle](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/XP-Bottle)
 11. [Element Paintings](url)
