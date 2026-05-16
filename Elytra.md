@@ -8,8 +8,10 @@
 
 3 = Phantom Membrane
 
+# = Air
+
 121
 
 333
 
-3 3
+3#3
