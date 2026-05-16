@@ -2,4 +2,12 @@
 ## ALL RECIPES
 1. [Budding Amethyst](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Budding-Amethyst)
 2. [Chainmail Armor](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Chainmail-Armor)
-
+3. [Echo Shard](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Echo-Shard)
+4. [Horse Armor](url)
+5. [Nautilus Armor](url)
+6. [Elytra](url)
+7. [Enchanted Golden Apples](url)
+8. [Heavy Core](url)
+9. [Music Discs](url)
+10. [XP Bottle](url)
+11. [Element Paintings](url)
