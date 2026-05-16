@@ -4,10 +4,12 @@
 
 1 = Material that Horse Armor is made from
 
-1 1
+0 = Air
+
+101
 
 111
 
-1 1
+101
 
 For Netherite Horse Armor, use a Netherite Upgrade Template in a smithing table on Diamond Horse Armor to create it.
