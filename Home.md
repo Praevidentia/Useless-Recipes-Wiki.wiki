@@ -10,4 +10,4 @@
 8. [Heavy Core](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Heavy-Core)
 9. [Music Discs](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Music-Discs)
 10. [XP Bottle](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/XP-Bottle)
-11. [Element Paintings](url)
+11. [Element Paintings](https://github.com/Praevidentia/Useless-Recipes-Wiki/wiki/Element-Paintings)
