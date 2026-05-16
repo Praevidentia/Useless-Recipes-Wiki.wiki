@@ -9,4 +9,4 @@
 
 1 1
 
-Follow this exact format for all Horse Armor recipes.
+For Netherite Horse Armor, use a Netherite Upgrade Template in a smithing table on Diamond Horse Armor to create it.
