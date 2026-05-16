@@ -7,11 +7,9 @@
 
 3 = Block of Amethyst
 
-Each - marks a different row.
+121
 
--121
+232
 
--232
-
--121
+121
 
